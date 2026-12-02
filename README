@@ -3,12 +3,12 @@ Mis Medicamentos
 Aplicación web sencilla hecha en un solo archivo HTML para llevar el control diario de medicamentos y horarios de toma. La desarrollé pensando en que fuera fácil de leer, rápida de usar desde el celular o la computadora y que no dependiera de servidores ni cuentas de usuario.
 
 Qué hace:
-Control diario:** Muestra la lista de medicamentos con la cantidad de pastillas y los turnos del día (mañana, tarde o noche) para marcarlos como tomados u omitidos.
-Resumen del día:** Contadores en la parte superior para ver rápido cuántas tomas faltan y cuántas ya se hicieron.
-Reinicio automático:** Cada vez que empieza un día nuevo, la app archiva automáticamente el registro del día anterior y limpia el panel para empezar de cero.
-Calendario:** Permite revisar fechas anteriores y ver el detalle de qué se tomó o se omitió cada día.
-Historial:** Guarda un registro cronológico con fecha y hora de cada toma marcada, con opción para borrarlo si hace falta.
-Guardado local:** Todos los datos se almacenan directamente en el navegador usando `localStorage`.
+Control diario: Muestra la lista de medicamentos con la cantidad de pastillas y los turnos del día (mañana, tarde o noche) para marcarlos como tomados u omitidos.
+Resumen del día: Contadores en la parte superior para ver rápido cuántas tomas faltan y cuántas ya se hicieron.
+Reinicio automático: Cada vez que empieza un día nuevo, la app archiva automáticamente el registro del día anterior y limpia el panel para empezar de cero.
+Calendario: Permite revisar fechas anteriores y ver el detalle de qué se tomó o se omitió cada día.
+Historial: Guarda un registro cronológico con fecha y hora de cada toma marcada, con opción para borrarlo si hace falta.
+Guardado local: Todos los datos se almacenan directamente en el navegador usando `localStorage`.
 
 Tecnologías:
 - HTML5
